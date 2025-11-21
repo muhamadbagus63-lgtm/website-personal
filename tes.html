@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Sertifikat</title>
+    <style>
+        /* CSS Styling untuk tampilan verifikasi */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .verification-box {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            border-top: 5px solid #007bff; /* Garis biru sebagai header */
+        }
+
+        h1 {
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 5px;
+            font-size: 1.8em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6c757d;
+            margin-bottom: 25px;
+            font-size: 0.9em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px 0;
+            text-align: left;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        th {
+            width: 35%;
+            font-weight: 600;
+            color: #495057;
+            vertical-align: top;
+        }
+
+        td {
+            width: 65%;
+            color: #212529;
+        }
+        
+        /* Highlight status */
+        .status-row td {
+            font-weight: bold;
+            font-size: 1.1em;
+            padding-top: 20px;
+            border-bottom: none;
+        }
+
+        .status-verified {
+            color: #28a745; /* Warna hijau untuk status terverifikasi */
+            background-color: #e6ffed;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="verification-box">
+    <h1>Verifikasi Sertifikat ✨</h1>
+    <p class="subtitle">Data keabsahan sertifikat ini telah terverifikasi oleh Belajar Era Digital.</p>
+    
+    <table>
+        <tr>
+            <th>Nama Peserta</th>
+            <td>*Muhamad adji bagus, S.Pd*</td>
+        </tr>
+        <tr>
+            <th>No. Pendaftaran</th>
+            <td>54</td>
+        </tr>
+        <tr>
+            <th>Instansi</th>
+            <td>SDN 022 MUARA KAMAN</td>
+        </tr>
+        <tr>
+            <th>Kegiatan</th>
+            <td>Diklat 32JP Implementasi Komprehensif Pembelajaran Sosial Emosional (PSE): Strategi Mengoptimalkan Peran Guru Menciptakan Ekosistem Sekolah Sehat Mental Sesuai Nilai dan Etika Pendidik</td>
+        </tr>
+        <tr class="status-row">
+            <th>Status</th>
+            <td><span class="status-verified">TERVERIFIKASI</span></td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
